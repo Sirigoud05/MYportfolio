@@ -1,0 +1,98 @@
+body {
+    background: 
+        url("https://st.depositphotos.com/1074550/2952/i/450/depositphotos_29522159-stock-photo-abstract-pastel-pink-and-white.jpg") 
+        center/cover fixed;
+    color: #333;
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+nav {
+    background: #4edfe9;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px;
+    background: #f0f0f0;
+    text-align: center;
+}
+
+/* Sections */
+section {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Project Cards */
+.project-card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Skill Bars */
+.skill-bar {
+    width: 100%;
+    background: #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.skill-bar span {
+    display: block;
+    padding: 8px;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Forms */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #bbb;
+}
+
+form button {
+    background: #4dbab4;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eee;
+    margin-top: 20px;
+}
